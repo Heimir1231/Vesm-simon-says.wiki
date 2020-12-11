@@ -1,26 +1,24 @@
-**Tilgangurinn:** Þetta er lokarverkefni í Verksmiðjun 1 2020.
+**Tilgangurinn:** Að búa til minnisleik sem að kallast Simon Says
 
 **Helstu atriði:** 
-Ég þurfti að búa til jólatré og kassann í inkscape(Sem er 2D hönnunar forrit) og senda það í skurðarvél sem að brennur jólatréð og kassan í viðar plötur. síðan þurfti ég að lóða nokkra hluti(má sjá í efnis hlutanum) á veroboard og síðan perur sem að eru límdar við tréð.
+Ég byrjaði á því að búa til tenginganar á tinkercad og síðan setti ég allt upp á breadboard. Ég hafði ekki nóg tíma til þess að setja verkefnið upp á Veróbretti.
 
 **Hvað þurfti ég fyrir þetta verkefni:** 
-* 3 viðnám (220 Ω)
-* 6 mismunandi víra
-* Veróboard
-* Arduino Uno
-* lítinn arduino hátalara
+* 15 víra
+* 4 330Ω Viðnám
+* 4 led perur
+* 4 takkar
+* 1 arduino hátalari
 
 **Vandamál:** 
-* Þegar að ég reyndi að setja samann kassann sá ég að veggirnir á kassanum voru ekki jafn stórir. Til þess að leysa það pússaði ég veggina þannig að þeir 
-  passa samann
+* engin vandamál
 
-**Myndir af 2D skjalinu og Videó af verkefninu**
+**Myndir af 3d skjalinu og Videó af verkefninu**
 
-[Videó af jólatrénu tilbúið](https://youtu.be/4IXfpYJqkes)
+[Videó af Leiknum á breadboard](https://youtu.be/K5-0iAdFQmE)
 
-![Screenshot 2020-12-06 180219](https://user-images.githubusercontent.com/70374577/101288228-57845800-37ed-11eb-86fe-84775a1c1795.png)
+![20201118_163946](https://user-images.githubusercontent.com/70374577/101952166-20001c00-3bf0-11eb-885d-3ff4201490af.jpg)
 
-![Tengingar](https://user-images.githubusercontent.com/70374577/101288229-59e6b200-37ed-11eb-984d-42916ec318b2.png)
 
 
 
